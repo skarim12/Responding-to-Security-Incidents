@@ -49,6 +49,3 @@ Compared the hashes of the backup and current `blog.elf` to confirm it had been 
 
 Incident response, SIEM analysis, file integrity monitoring, log analysis, SSH key management, load balancer configuration, case management
 
-## Note
-
-This was completed in a virtual lab environment as part of my Cybersecurity Systems coursework at St. John's University. All systems and IP addresses are from the lab.
